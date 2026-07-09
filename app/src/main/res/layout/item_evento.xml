@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <ImageView
+            android:id="@+id/ivBannerEvento"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvTituloEvento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Título del Evento"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvDetallesEvento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Detalles del evento aquí..."
+            android:textSize="14sp"
+            android:textColor="#616161"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Contenedor horizontal para que los dos botones queden en la misma línea -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <!-- El botón del mapa que ya tenías -->
+            <Button
+                android:id="@+id/btnComoLlegar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                android:text="📍 Cómo llegar"
+                android:visibility="gone"
+                style="?android:attr/buttonStyleSmall"/>
+
+            <!-- El NUEVO botón para la imagen, con el mismo estilo -->
+            <Button
+                android:id="@+id/btnVerImagen"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp"
+                android:text="🖼️ Ver Imagen"
+                android:visibility="gone"
+                style="?android:attr/buttonStyleSmall"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

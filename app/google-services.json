@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "218434516340",
+    "project_id": "fiestas-y-d14a8",
+    "storage_bucket": "fiestas-y-d14a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218434516340:android:6027d8443357928de9a821",
+        "android_client_info": {
+          "package_name": "com.example.migloboapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPQecNl-h25eQD8onvUGcuDggKioanSbE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
